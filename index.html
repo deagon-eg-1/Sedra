@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedra</title>
+    <link rel="icon" href="assets/img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    </head>
+
+<body>
+    <main class=" relative dark:bg-[#2C3E50] bg-[#FAF6F2]">
+        <header
+            class="flex items-center justify-evenly py-5 px-5 fixed top-0 bg-none gap-x-5 z-999 duration-300 ease-inl w-full">
+            <div class="logo text-3xl text-[#F1C40F] font-bold">
+                <img src="assets/img/logo.png" alt="logo" class="w-15 h-15">
+            </div>
+            <div class="manu-pages flex justify-end">
+                <div class="icon-open xl:hidden flex">
+                    <i class="fa-solid fa-bars text-[#333333] dark:text-white" style="cursor: pointer;"></i>
+                </div>
+                <div
+                    class="container-pages text-xl items-center justify-between xl:flex duration-500 ease-in shadow-lg xl:shadow-none dark:shadow-none ">
+                    <nav class="mr-5">
+                        <ul class="flex gap-x-8 mb-5 xl:mb-0 text[#333333] flex-col xl:flex-row gap-y-5">
+                            <li class="active">
+                                <a href="#" class="dark:text-white">Home</a>
+                            </li>
+                            <li>
+                                <a href="#" class="dark:text-white">Menu</a>
+                            </li>
+                            <li>
+                                <a href="#" class="dark:text-white">Offers</a>
+                            </li>
+                            <li>
+                                <a href="#" class="dark:text-white">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="reserve-now">
+                        <button
+                            class="bg-[#D35400] py-1 px-3 rounded-lg text-[#fff] hover:scale-[1.1] duration-300 ease-in">Reserve
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+            </header>
+
+        <section class="hero-section bg-[#FAF6F2] dark:bg-[#2C3E50] w-full">
+            <div
+                class="content-hero max-w-7xl mx-auto text-center py-20 flex flex-col items-center justify-center pl-5 h-[100vh]  w-full">
+                <h1 class="text-4xl md:text-7xl lg:text-8xl font-bold text-[#ffffff] mb-5 w-full">Welcome to <span
+                        class="text-[#F1C40F]">Sedra</span> Restaurant</h1>
+                <p class="text-xs lg:text-lg text-[#c7c7c7] mb-10 w-full">Experience the best dining with our exquisite
+                    dishes and
+                    warm
+                    hospitality.</p>
+                <button
+                    class="bg-[#D35400] text-white py-2 px-5 rounded-lg hover:scale-[1.1] duration-300 ease-in w-fit">Explore
+                    Menu</button>
+            </div>
+            </section>
+
+        <section class="why-choose-us bg-[#FAF6F2] dark:bg-[#2C3E50] h-full">
+            <h2 class="w-full text-center text-[#333333] dark:text-white text-3xl font-bold p-15">Why Choose Us</h2>
+            <div class="details-why-section max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 ">
+                <div class="img">
+                    <img src="assets/img/image-section-why-choose.jpg" alt="">
+                </div>
+                <div class="features grid p-5">
+                    <div class="details">
+                        <h3 class="text-3xl font-bold text-[#333333] dark:text-white mb-3">Discover What Makes Us Special</h3>
+                        <p class="text-[#989999] dark:text-gray-300">
+                            A showcase of what sets us apart — from our commitment to using fresh, high-quality
+                            ingredients to our carefully crafted recipes, all made with love and delivered to you
+                            quickly for the best dining experience
+                        </p>
+                    </div>
+                    <div class="cards grid grid-cols-2  gap-5 ">
+                        <div class="feature item-b-t flex flex-col items-center p-3 bg-[#ffffff] dark:bg-[#34495E] rounded-lg  "
+                            id="item-b-t">
+                            <img src="assets/img/fresh-ingredients-icon.jpg" alt="Fresh Ingredients">
+                            <h3 class="dark:text-white">Fresh Ingredients</h3>
+                            <p class="dark:text-gray-300">We use only the finest and freshest ingredients for all our desserts.</p>
+                        </div>
+                        <div class="feature item-b-t flex flex-col items-center p-3 bg-[#ffffff] dark:bg-[#34495E] rounded-lg  "
+                            id="item-b-t">
+                            <img src="assets/img/recipes.png" alt="Special Recipes">
+                            <h3 class="dark:text-white">Special Recipes</h3>
+                            <p class="dark:text-gray-300">Our desserts are crafted from unique recipes you won’t find anywhere else.</p>
+                        </div>
+                        <div class="feature item-b-t flex flex-col items-center p-3 bg-[#ffffff] dark:bg-[#34495E] rounded-lg  "
+                            id="item-b-t">
+                            <img src="assets/img/homemade-love-icon.jpg" alt="Made with Love">
+                            <h3 class="dark:text-white">Made with Love</h3>
+                            <p class="dark:text-gray-300">Every sweet is prepared with passion and attention to detail.</p>
+                        </div>
+                        <div class="feature item-b-t flex flex-col items-center p-3 bg-[#ffffff] dark:bg-[#34495E] rounded-lg "
+                            id="item-b-t">
+                            <img src="assets/img/fast-delivery.png" alt="Fast Delivery">
+                            <h3 class="dark:text-white">Fast Delivery</h3>
+                            <p class="dark:text-gray-300">Get your favorite treats delivered to your door quickly and fresh.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </section>
+
+        <section class="menu-section bg-[#FAF6F2] dark:bg-[#2C3E50]">
+            <div class="menu-filters p-8 flex justify-center flex-wrap gap-5">
+                <button class="active bg-[#D35400] text-white" data-filter="all">All</button>
+                <button data-filter="gardmange" class="dark:text-white">Gardmange</button>
+                <button data-filter="oriental" class="dark:text-white">Oriental Sweets</button>
+                <button data-filter="cakes" class="dark:text-white">Cakes</button>
+                <button data-filter="bakery" class="dark:text-white">Bakery</button>
+            </div>
+
+            <div class="menu-grid flex max-w-7xl mx-auto p-5 pb-15" data-mouse-down-at="0" data-prev-percentage="0"
+                data-percentage="0">
+
+                <div class="menu-item all oriental bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/basbousa.jpg">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">Basbousa</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$7.50</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all gardmange bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/canape.jpg" alt="Juice">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">canape</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$0.50</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all cakes bg-white dark:bg-[#34495E]" id="item-b-t">
+                    <img src="assets/img/special.jpg" alt="Cake" draggable="false">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">special cake</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$30</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all gardmange bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/clup-sandwich.jpg" alt="Ice Cream">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">clup sandwich</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$4.50</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all gardmange bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/mini-sandwiche.jpg" alt="Burger">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">mini sandwiche</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$2.50</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all oriental bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/Kunafa.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">Kunafa</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$14.89</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all bakery bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/fter.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">Fatayer Meshaltet</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$7.50</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all oriental bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/knafa.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">Kunafa</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$5.50</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all cakes bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/lotus-torte.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">lotus cake</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$20.99</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all cakes bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/mango-torte.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">mango cake</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$24.99</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all oriental bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/moled.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">Mawlid sweets</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$1.99</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all bakery bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/pate.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">pate</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$2.99</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item all bakery bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/salizon.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">salizon</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$0.99</p>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+                <div class="menu-item torte gardmange bg-white dark:bg-[#34495E]" id="item-b-t" draggable="false">
+                    <img src="assets/img/salmon-torte.jpg" alt="Pizza">
+                    <div class="details-item">
+                        <h3 class="dark:text-white">salmon cakes</h3>
+                        <div class="reating">
+                            <p class="dark:text-gray-300">$29.99</p>
+                            <div class="star text-sm">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <button><i class="fa-solid fa-cart-shopping"></i></button>
+                </div>
+
+
+            </div>
+        </section>
+
+
+        <section class="Special-offers bg-[#2C3E50] py-10 dark:bg-[#34495E]">
+            <h2 class="w-full text-center text-[#FAF6F2] text-3xl font-bold mb-10">Special Offers</h2>
+
+            
+            <div class="sliderTrack max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-6 px-4">
+                <button id="prev">‹</button>
+                <button id="next">›</button>
+
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                        <img src="assets/img/labubu.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">labubu cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                    <div class="flex-1">
+                        <img src="assets/img/make-it.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+                    </div>
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">Make it Special cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                    <div class="flex-1">
+                        <img src="assets/img/labubu.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+                    </div>
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">labubu cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                    <div class="flex-1">
+                        <img src="assets/img/make-it.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+                    </div>
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">Make it Special cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                        <img src="assets/img/labubu.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">labubu cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                    <div class="flex-1">
+                        <img src="assets/img/make-it.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+                    </div>
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">Make it Special cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                    <div class="flex-1">
+                        <img src="assets/img/labubu.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+                    </div>
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">labubu cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-item bg-[#FAF6F2] dark:bg-[#34495E] text-white rounded-lg shadow-lg flex-1">
+                    <div class="flex-1">
+                        <img src="assets/img/make-it.jpg" alt="Special Offer" class="rounded-lg shadow-lg w-full">
+                    </div>
+
+                    <div class="content-item flex-1 text-center lg:text-left">
+                        <h3 class="text-2xl font-bold text-[#2C3E50] dark:text-white">Make it Special cake</h3>
+                        <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                            Get a $15 discount cake<span class="font-bold text-[#D35400]">$25</span>.
+                        </p>
+
+                        <div class="flex justify-center lg:justify-start gap-4 mt-5 text-[#D35400] font-bold text-lg"
+                            id="countdown">
+                            <div><span id="days">00</span>d</div>
+                            <div><span id="hours">00</span>h</div>
+                            <div><span id="minutes">00</span>m</div>
+                            <div><span id="seconds">00</span>s</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            </div>
+        </section>
+
+
+        <section class="customers bg-[#fff] dark:bg-[#2C3E50] py-12">
+
+            <div class="text-center mb-10">
+                <h2 class="w-full text-center text-[#333333] dark:text-white text-3xl font-bold">What Our Customers Say</h2>
+                <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">
+                    Sweet words from our happy customers at <span class="font-bold">Sidra</span>.
+                </p>
+            </div>
+
+
+            <div class="max-w-7xl flex justify-center mx-auto relative">
+                <div class="overflow-hidden rounded-lg shadow-xl">
+                    <div class="flex transition-transform duration-500" id="testimonial-track">
+
+                        <div class="min-w-full p-8 bg-white dark:bg-[#34495E] flex flex-col items-center text-center gap-4">
+                            <div class="flex gap-10 justify-between items-center">
+                                <img src="assets/img/customers-1.jpeg" class="rounded-full shadow-md w-[60px] h-[60px]"
+                                    alt="Customer 1">
+                                <h3 class="font-bold text-[#2C3E50] dark:text-white">Omar Hassan</h3>
+                            </div>
+                            <p class="text-[#333] dark:text-gray-300 opacity-80 max-w-xl">
+                                “Sidra's baklava is the best I’ve ever had! The perfect balance of sweetness and
+                                crunch.”
+                            </p>
+                        </div>
+
+                        <div class="min-w-full p-8 bg-white dark:bg-[#34495E] flex flex-col items-center text-center gap-4">
+                            <div class="flex gap-10 justify-between items-center">
+                                <img src="assets/img/customers-3.png" class="rounded-full shadow-md w-[60px]"
+                                    alt="Customer 2">
+                                <h3 class="font-bold text-[#2C3E50] dark:text-white">Layla Mansour</h3>
+                            </div>
+                            <p class="text-[#333] dark:text-gray-300 opacity-80 max-w-xl">
+                                “Their French eclairs are simply divine! Sidra has mastered both Eastern and Western
+                                desserts.”
+                            </p>
+                        </div>
+
+                        <div class="min-w-full p-8 bg-white dark:bg-[#34495E] flex flex-col items-center text-center gap-4">
+                            <div class="flex gap-10 justify-between items-center">
+                                <img src="assets/img/customers-2.jpg" class="rounded-full shadow-md w-[60px] h-[60px]"
+                                    alt="Customer 3">
+                                <h3 class="font-bold text-[#2C3E50] dark:text-white">Youssef Ali</h3>
+                            </div>
+                            <p class="text-[#333] dark:text-gray-300 opacity-80 max-w-xl">
+                                “From kunafa to tiramisu, Sidra never disappoints. A true heaven for dessert lovers.”
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="reservation bg-[#FAF6F2] dark:bg-[#2C3E50] py-12">
+
+            <div class="text-center mb-10">
+                <h2 class="w-full text-center text-[#333333] dark:text-white text-3xl font-bold">Contact & Reservation</h2>
+                <p class="text-[#333] dark:text-gray-300 opacity-80 mt-2">Book your table at <span class="font-bold">Sidra</span> and enjoy
+                    our sweet delights.</p>
+            </div>
+
+
+            <div class="max-w-7xl mx-auto mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+
+
+                <form class="bg-white dark:bg-[#34495E] shadow-lg rounded-lg p-8 space-y-4">
+                    <div>
+                        <label class="block font-semibold text-[#2C3E50] dark:text-white">Name</label>
+                        <input type="text" placeholder="Your Name"
+                            class="w-full border border-gray-300 dark:border-gray-600 rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#D35400] dark:bg-gray-700 dark:text-white">
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-[#2C3E50] dark:text-white">Phone</label>
+                        <input type="tel" placeholder="Your Phone"
+                            class="w-full border border-gray-300 dark:border-gray-600 rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#D35400] dark:bg-gray-700 dark:text-white">
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-[#2C3E50] dark:text-white">Date</label>
+                        <input type="date"
+                            class="w-full border border-gray-300 dark:border-gray-600 rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#D35400] dark:bg-gray-700 dark:text-white">
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-[#2C3E50] dark:text-white">Number of People</label>
+                        <input type="number" min="1" placeholder="e.g. 4"
+                            class="w-full border border-gray-300 dark:border-gray-600 rounded p-2 focus:outline-none focus:ring-2 focus:ring-[#D35400] dark:bg-gray-700 dark:text-white">
+                    </div>
+                    <button type="submit"
+                        class="bg-[#D35400] hover:bg-[#a84300] text-white font-bold py-2 px-6 rounded transition">Reserve</button>
+                </form>
+
+
+                <div class="rounded-lg overflow-hidden shadow-lg">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.126000000000!2d-122.41941548468183!3d37.774929279759804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c!2sSidra%20Desserts!5e0!3m2!1sen!2s!4v0000000000"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+
+        <footer class="bg-[#2C3E50] text-white py-8 dark:bg-[#34495E]">
+            <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-[#D35400] transition">Home</a></li>
+                        <li><a href="#" class="hover:text-[#D35400] transition">Menu</a></li>
+                        <li><a href="#" class="hover:text-[#D35400] transition">About</a></li>
+                        <li><a href="#" class="hover:text-[#D35400] transition">Contact</a></li>
+                    </ul>
+                </div>
+
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4 text-2xl">
+                        <a href="#" class="hover:text-[#D35400] transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-[#D35400] transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-[#D35400] transition"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+
+                <div class="flex flex-col justify-center">
+                    <p class="text-sm opacity-80">© 2025 Sidra. All Rights Reserved.</p>
+                    <p class="text-sm opacity-80">Crafted with ❤️ for sweet lovers.</p>
+                </div>
+
+            </div>
+        </footer>
+
+
+        </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
