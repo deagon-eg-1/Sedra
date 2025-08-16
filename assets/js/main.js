@@ -190,3 +190,10 @@ prev.onclick = function(){
     active = active - 1 >= 0 ? active -1 : active;
     loadShow();
 }
+
+// Toggle dark mode
+const toggleModeButton = document.querySelector('.toggle-mode');
+toggleModeButton.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+  toggleModeButton.textContent = document.body.classList.contains('dark-mode') ? 'light' : 'dark';
+});
